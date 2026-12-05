@@ -34,11 +34,6 @@
       "undici@>=8 <8.12.2": "^8.12.2",
       "vite@>=8 <8.2.4": "^8.2.4",
       "zod@>=4 <4.6.6": "^4.6.6"
-    },
-    "auditConfig": {
-      "ignoreGhsas": [
-        "GHSA-mrhx-c7xc-m3w5"
-      ]
     }
   }
 }
